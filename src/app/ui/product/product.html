@@ -1,0 +1,16 @@
+<div class="container mt-4 product-container">
+  <div class="row g-4">
+    @for (item of products; track item.id){
+      <div class="col-3">
+        <div class="card">
+          <img src="{{item.image}}" class="img-pro">
+          <div class="card-body">
+            <h6 class="card-title">{{item.title}}</h6>
+            <p class="card-price">{{item.price}}</p>
+            <a [routerLink]="['/singleview-list',item.id]">Goto</a>
+          </div>
+        </div>
+      </div>
+    }
+    </div>
+</div>
