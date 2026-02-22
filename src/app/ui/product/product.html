@@ -3,7 +3,7 @@
     @for (item of products; track item.id){
       <div class="col-3">
         <div class="card">
-          <img src="{{item.image}}" class="img-pro">
+           <img [src]="item.images[0]" width="200">
           <div class="card-body">
             <h6 class="card-title">{{item.title}}</h6>
             <p class="card-price">{{item.price}}</p>
